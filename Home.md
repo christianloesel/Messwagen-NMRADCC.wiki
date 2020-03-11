@@ -6,3 +6,4 @@ Das Projekt "Messwagen NMRADCC" besteht generell aus einer Anzeigeplatine mit 7-
 * [Spannungsmesswagen](https://github.com/ghostriderace/Messwagen-NMRADCC/wiki/Spannungsmesswagen)
 
 ## ToDo
+* Lichtraumprofilmesswagen
