@@ -1,1 +1,1 @@
-Anzeigeplatine
+![](https://raw.githubusercontent.com/ghostriderace/Messwagen-NMRADCC/master/Anzeigeplatine/view.jpg)
