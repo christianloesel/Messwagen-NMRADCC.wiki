@@ -68,6 +68,12 @@ Neigungsmesswagen
 | ULN 2003 AD SMD
 | 1
 |-
+| IC6
+| MPU6050
+| Reichelt
+| DEBO SENS 3AXISH
+| 1
+|-
 | J2
 | Display
 | Reichelt
