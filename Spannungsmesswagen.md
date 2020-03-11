@@ -16,13 +16,13 @@ Programmiert sind neben fahrtrichtungsabhängigem Spitzensignal ein Port für In
 | Innenbeleuchtung
 |-
 | F2
-| Spannungsmessung Radsatz - Mittelschleifer
+| Spannungsmessung Mittelschleifer
 |-
 | F3
 | Pantograf heben/senken
 |-
 | F2 & F3
-| Spannungsmessung Radsatz - Oberleitung
+| Spannungsmessung Oberleitung
 |-
 | F4
 | Display dimmen
