@@ -1,3 +1,4 @@
+[[https://raw.githubusercontent.com/ghostriderace/Messwagen-NMRADCC/master/Neigungsmesswagen/view.jpg]]
 Neigungsmesswagen
 
 == BOM ==
