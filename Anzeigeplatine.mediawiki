@@ -41,12 +41,3 @@ Die einzelnen 7-Segment Anzeigen können auf der Platine getrennt werden und mit
 | HDSP-7503
 | 4
 |}
-
-
-
-Quantity	|Reference	|Value	|Lieferant	|Nummer|
-|1	|C1,	|100nF	|Reichelt	|KEM X7R0805 100N|
-|1	|IC1,	|MAX7219CWG	|Reichelt	|MAX 7219 CWG|
-|1	|J1,	|Conn_01x05	|Fischer Elektronik	|SL LP 7 SMD 030 5 G|
-|1	|R1,	|10K	|Reichelt	|RND 0805 1 10K|
-|4	|U4,U3,U2,U1,	|HDSP-7503	|BG-Electronics	|HDSP-7503|
