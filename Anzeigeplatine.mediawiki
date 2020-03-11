@@ -4,7 +4,7 @@ Die Anzeigeplatine ist rückseitig mit einem MAX7219 bestückt. Als Anschluss di
 Die einzelnen 7-Segment Anzeigen können auf der Platine getrennt werden und mittels Drahtbrücken in neuen Abständen wieder zusammengefügt werden. Damit ist eine Anpassung auf verschiedene Fensterabstände der Modellbahnwagen möglich.
 
 ## BOM
-|Quantity	|Reference	|Value	|Lieferant	|Nummer|
+Quantity	|Reference	|Value	|Lieferant	|Nummer|
 |1	|C1,	|100nF	|Reichelt	|KEM X7R0805 100N|
 |1	|IC1,	|MAX7219CWG	|Reichelt	|MAX 7219 CWG|
 |1	|J1,	|Conn_01x05	|Fischer Elektronik	|SL LP 7 SMD 030 5 G|
