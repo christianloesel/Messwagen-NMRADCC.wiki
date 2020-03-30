@@ -135,6 +135,6 @@ Programmiert sind neben fahrtrichtungsabhängigem Spitzensignal ein Port für In
 |R7
 |1K
 |Reichelt
-|RND 0805 1 1,5K
+|RND 0805 1 1K
 |1
 |}
