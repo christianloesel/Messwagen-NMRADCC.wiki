@@ -35,7 +35,7 @@ Die einzelnen 7-Segment Anzeigen können auf der Platine getrennt werden und mit
 | RND 0805 1 10K
 | 1
 |-
-| U4,U3,U2,U1
+| U1,U2,U3,U4
 | HDSP-7503
 | BG-Electronics
 | HDSP-7503
