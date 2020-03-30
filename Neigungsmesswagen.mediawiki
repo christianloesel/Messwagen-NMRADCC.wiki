@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/ghostriderace/Messwagen-NMRADCC/master/Neigungsmesswagen/view.jpg]]
+[[https://raw.githubusercontent.com/christianloesel/Messwagen-NMRADCC/master/Neigungsmesswagen/view.jpg]]
 Die Decoder-/Messplatine des Neigungsmesswagen wird durch das Modellbahngleis mit Strom versorgt.
 
 Ein ATmega328P ließt mithilfe eines 6N137 Optokopllers und der NMRADCC Bibliothek das Gleissignal aus.
