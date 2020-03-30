@@ -26,9 +26,6 @@ Programmiert sind neben fahrtrichtungsabhängigem Spitzensignal ein Port für In
 |-
 | F4
 | Display dimmen
-|-
-| F5
-| MPU6050 Sensor kalibrieren
 |}
 
 == BOM ==
